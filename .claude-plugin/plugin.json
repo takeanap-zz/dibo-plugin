@@ -1,0 +1,42 @@
+{
+  "name": "dibo",
+  "displayName": "D:bo – Design Criteria",
+  "version": "0.1.0",
+  "description": "Define your own design criteria and have Claude use them when it designs, builds or reviews UI. For people whose AI-made screens come out inconsistent or generic, or who have no written design guidelines yet.",
+  "author": {
+    "name": "takeanap Inc.",
+    "email": "team@takeanap.life",
+    "url": "https://dibo.so/"
+  },
+  "license": "MIT",
+  "homepage": "https://dibo.so/",
+  "documentationUrl": "https://dibo.so/support",
+  "supportUrl": "https://dibo.so/support",
+  "privacyPolicyUrl": "https://dibo.so/legal/privacy",
+  "termsOfServiceUrl": "https://dibo.so/legal/terms",
+  "icon": "./assets/icon.svg",
+  "keywords": [
+    "dibo",
+    "design",
+    "design-criteria",
+    "design-guidelines",
+    "design-review",
+    "design-feedback",
+    "design-consistency",
+    "design-preferences",
+    "design-references",
+    "style-guide",
+    "ui",
+    "ux",
+    "ui-review",
+    "frontend",
+    "landing-page",
+    "디보",
+    "디자인 기준",
+    "디자인 가이드",
+    "디자인 리뷰",
+    "ディボ",
+    "デザイン基準",
+    "デザインレビュー"
+  ]
+}

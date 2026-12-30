@@ -1,0 +1,12 @@
+{
+  "name": "takeanap",
+  "owner": { "name": "takeanap Inc.", "email": "team@takeanap.life" },
+  "description": "Plugins by takeanap Inc., the makers of D:bo.",
+  "plugins": [
+    {
+      "name": "dibo",
+      "source": "./",
+      "description": "Define your own design criteria and have Claude use them when it designs, builds or reviews UI."
+    }
+  ]
+}

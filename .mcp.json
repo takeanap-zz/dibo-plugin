@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "dibo": { "type": "http", "url": "https://dibo.so/api/mcp" }
+  }
+}
