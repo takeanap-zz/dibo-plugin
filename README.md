@@ -17,7 +17,7 @@ D:bo helps you turn your design choices into written criteria, then lets Claude 
 - "이 화면을 내 디자인 기준으로 리뷰해줘."
 - "デザイン基準に沿ってこの画面をレビューして。"
 
-You can also run `/dibo:design-review` or `/dibo:design-criteria`.
+You can also run `/dibo-design:design-review` or `/dibo-design:design-criteria`.
 
 ## Set up
 
@@ -25,7 +25,7 @@ You can also run `/dibo:design-review` or `/dibo:design-criteria`.
 2. Install this plugin, then connect the `dibo` server. In Claude Code, run this command and then open `/mcp`:
 
    ```text
-   /plugin install dibo --marketplace takeanap-zz/dibo-plugin
+   /plugin install dibo-design --marketplace takeanap-zz/dibo-plugin
    ```
 
 3. Sign in to D:bo, then choose personal criteria or one project and review the permissions.
