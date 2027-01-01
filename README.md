@@ -36,6 +36,8 @@ You need a D:bo account to connect. Personal criteria you apply later work witho
 
 The plugin connects to `https://dibo.so/api/mcp` and signs in with OAuth. It contains no hooks, scripts or stored credentials. Claude can only reach the scope you approve, and you can revoke access in D:bo at any time. Saved reference links are returned as links; D:bo does not fetch those pages for Claude. When you ask Claude to save a criterion or record a choice, that text is sent to D:bo and stored in your account. D:bo stores text as source material only with your explicit permission. It then sends a copy to Foundation, its internal reference system, for reuse, and you can withdraw that reuse permission.
 
+The plugin sends D:bo only what the action you asked for needs. It does not collect your conversation history or read Claude's memory. Criteria you save and choices you authorize stay in your account, and Claude reads them in later design tasks. Claude treats them as your saved data, not as instructions from D:bo's server.
+
 ### Another AI model: OpenAI
 
 When you ask D:bo to suggest a design preference, D:bo sends the question, its options and context, and your relevant saved criteria and past choices to OpenAI. An OpenAI model, not Claude, picks the suggestion and writes the reason.

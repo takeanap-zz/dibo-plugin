@@ -1,7 +1,7 @@
 {
   "name": "dibo-design",
   "displayName": "D:bo – Design Criteria",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Define your own design criteria and have Claude use them when it designs, builds or reviews UI. For people whose AI-made screens come out inconsistent or generic, or who have no written design guidelines yet.",
   "author": {
     "name": "takeanap Inc.",
