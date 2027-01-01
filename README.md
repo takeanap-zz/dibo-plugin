@@ -34,6 +34,13 @@ You need a D:bo account to connect. Personal criteria you apply later work witho
 
 ## Data and permissions
 
-The plugin connects to `https://dibo.so/api/mcp` and signs in with OAuth. It contains no hooks, scripts or stored credentials. Claude can only reach the scope you approve, and you can revoke access in D:bo at any time. Saved reference links are returned as links; D:bo does not fetch those pages for Claude. When you ask Claude to save a criterion or record a choice, that text is sent to D:bo and stored in your account. Asking for a suggested preference may send details of that task to D:bo's AI provider.
+The plugin connects to `https://dibo.so/api/mcp` and signs in with OAuth. It contains no hooks, scripts or stored credentials. Claude can only reach the scope you approve, and you can revoke access in D:bo at any time. Saved reference links are returned as links; D:bo does not fetch those pages for Claude. When you ask Claude to save a criterion or record a choice, that text is sent to D:bo and stored in your account. D:bo stores text as source material only with your explicit permission. It then sends a copy to Foundation, its internal reference system, for reuse, and you can withdraw that reuse permission.
+
+### Another AI model: OpenAI
+
+When you ask D:bo to suggest a design preference, D:bo sends the question, its options and context, and your relevant saved criteria and past choices to OpenAI. An OpenAI model, not Claude, picks the suggestion and writes the reason.
+
+- 한국어: 디자인 취향 제안을 요청하면 질문과 관련 기준, 과거 선택을 OpenAI에 보내요. 제안과 이유는 Claude가 아니라 OpenAI의 AI 모델이 작성해요.
+- 日本語: デザインの好みの提案を依頼すると、質問と関連する基準、過去の選択をOpenAIに送ります。提案と理由は、ClaudeではなくOpenAIのAIモデルが作成します。
 
 [Support](https://dibo.so/support) · [Privacy policy](https://dibo.so/legal/privacy) · [Terms](https://dibo.so/legal/terms)
